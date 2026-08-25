@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2700" viewBox="0 0 1800 2700">
+  <!-- Front cover comp 1: "One of Twelve" — scales tipped by a single juror.
+       6x9 proportions at 300dpi. Cream field, ink linework, EB Garamond title. -->
+  <defs>
+    <style>
+      .serif { font-family: "EB Garamond 12", "EB Garamond", Garamond, serif; }
+      .sans  { font-family: "Source Sans 3", "Source Sans Pro", Avenir, sans-serif; }
+      .ink   { fill: #26221c; }
+      .inkline { stroke: #26221c; fill: none; }
+    </style>
+  </defs>
+
+  <!-- cream field -->
+  <rect width="1800" height="2700" fill="#f7f2e4"/>
+
+  <!-- thin border frame, classic -->
+  <rect x="72" y="72" width="1656" height="2556" fill="none" stroke="#26221c" stroke-width="3"/>
+  <rect x="88" y="88" width="1624" height="2524" fill="none" stroke="#26221c" stroke-width="1"/>
+
+  <!-- title block -->
+  <text x="900" y="360" text-anchor="middle" class="sans ink" font-size="44" letter-spacing="26">A  CITIZEN&#8217;S  HISTORY  OF  THE  LAST  VETO</text>
+  <text x="900" y="560" text-anchor="middle" class="serif ink" font-size="170">Jury</text>
+  <text x="900" y="740" text-anchor="middle" class="serif ink" font-size="170">Nullification</text>
+  <line x1="700" y1="820" x2="1100" y2="820" stroke="#26221c" stroke-width="3"/>
+  <text x="900" y="910" text-anchor="middle" class="serif ink" font-size="58" font-style="italic">Power, Controversy, and the</text>
+  <text x="900" y="985" text-anchor="middle" class="serif ink" font-size="58" font-style="italic">Future of Citizen Justice</text>
+
+  <!-- ===== the scales ===== -->
+  <g transform="translate(900,1750)">
+    <!-- pillar -->
+    <line x1="0" y1="-520" x2="0" y2="430" class="inkline" stroke-width="10"/>
+    <!-- base -->
+    <path d="M -180 430 L 180 430 L 140 470 L -140 470 Z" class="ink"/>
+    <!-- finial -->
+    <circle cx="0" cy="-540" r="22" class="ink"/>
+
+    <!-- tilted beam: right side (one juror) heavy/down, left side (eleven) up -->
+    <g transform="rotate(11)">
+      <line x1="-560" y1="-460" x2="560" y2="-460" class="inkline" stroke-width="10"/>
+      <!-- left chains + pan (eleven jurors, riding high) -->
+      <line x1="-560" y1="-460" x2="-640" y2="-210" class="inkline" stroke-width="4"/>
+      <line x1="-560" y1="-460" x2="-480" y2="-210" class="inkline" stroke-width="4"/>
+      <path d="M -680 -200 A 120 46 0 0 0 -440 -200" class="inkline" stroke-width="8"/>
+      <!-- right chains + pan (one juror, sunk low) -->
+      <line x1="560" y1="-460" x2="640" y2="-110" class="inkline" stroke-width="4"/>
+      <line x1="560" y1="-460" x2="480" y2="-110" class="inkline" stroke-width="4"/>
+      <path d="M 440 -100 A 120 46 0 0 0 680 -100" class="inkline" stroke-width="8"/>
+    </g>
+
+    <!-- eleven jurors on the high (left) pan: two rows of tiny figures -->
+    <g transform="rotate(11) translate(-560,-232)" class="ink">
+      <!-- row of 6 -->
+      <g transform="translate(-90,-38)">
+        <g id="fig"><circle cx="0" cy="-20" r="9"/><path d="M -10 -8 Q 0 -2 10 -8 L 8 26 L -8 26 Z"/></g>
+        <use href="#fig" x="36"/><use href="#fig" x="72"/><use href="#fig" x="108"/><use href="#fig" x="144"/><use href="#fig" x="180"/>
+      </g>
+      <!-- row of 5 -->
+      <g transform="translate(-72,6)">
+        <use href="#fig"/><use href="#fig" x="36"/><use href="#fig" x="72"/><use href="#fig" x="108"/><use href="#fig" x="144"/>
+      </g>
+    </g>
+
+    <!-- the one juror on the low (right) pan: slightly larger, standing alone -->
+    <g transform="rotate(11) translate(560,-138)" class="ink">
+      <circle cx="0" cy="-34" r="13"/>
+      <path d="M -14 -18 Q 0 -10 14 -18 L 11 30 L -11 30 Z"/>
+    </g>
+  </g>
+
+  <!-- author -->
+  <text x="900" y="2480" text-anchor="middle" class="sans ink" font-size="56" letter-spacing="18">BENJAMIN&#160;&#160;KOLIN</text>
+</svg>
